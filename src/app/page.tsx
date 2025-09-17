@@ -9,7 +9,7 @@ const HomePage = () => {
         We create powerful web applications using the latest technologies like Next.js and Tailwind CSS.
       </p>
       <Image
-        src="/hero.jpg"
+        src="/hero.webp"
         alt="Home Banner"
         width={800}
         height={400}
